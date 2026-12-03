@@ -1,5 +1,7 @@
 # nulls headless client
 
+(not updated!)
+
 [**RU**](README.md) · [EN](README.en.md) · [TR](README.tr.md) · [ZH](README.zh.md)
 
 [![ci](https://github.com/Patrick-9936/nulls-headless-client/actions/workflows/ci.yml/badge.svg)](https://github.com/Patrick-9936/nulls-headless-client/actions/workflows/ci.yml)
